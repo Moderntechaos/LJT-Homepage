@@ -7,7 +7,14 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I am **Junteng Liu**, a first-year PhD candidate at the HKUST NLP Group, supervised by Professor Junxian He. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. My research focuses on natural language processing and machine learning.
+Hi, I am **Junteng Liu**, a first-year PhD candidate at the HKUST NLP Group. I am supervised by Professor Junxian He and graduated from Shanghai Jiao Tong University (SJTU) in June 2024. My research focuses on natural language processing and machine learning.
+
+## Personal Details
+
+- **Name:** Junteng Liu
+- **Position:** First-year PhD candidate at HKUST NLP Group
+- **Supervisor:** Professor Junxian He
+- **Education:** Shanghai Jiao Tong University (SJTU), graduated in June 2024
 
 ## Research Interests
 
@@ -30,9 +37,9 @@ Hi, I am **Junteng Liu**, a first-year PhD candidate at the HKUST NLP Group, sup
 
 ### First Author
 
-1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025, arXiv). Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.
-2. **On the Perception Bottleneck of VLMs for Chart Understanding** (2025, arXiv). Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.
-3. **On the Universal Truthfulness Hyperplane Inside LLMs** (EMNLP 2024). Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He.
+1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025, arXiv). Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. Code is available on GitHub.
+2. **On the Perception Bottleneck of VLMs for Chart Understanding** (2025, arXiv). Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. Code: Vision4Chart.
+3. **On the Universal Truthfulness Hyperplane Inside LLMs** (EMNLP 2024). Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He. Code: Universal_Truthfulness_Hyperplane.
 
 ### Co-Author
 
