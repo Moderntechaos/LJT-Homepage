@@ -11,7 +11,7 @@ repository               : "Moderntechaos/LJT-Homepage"
 
 # Site Author
 author:
-  avatar           : 
+  avatar           : "profile.png"
   name             : "Junteng Liu"
   pronouns         : 
   bio              : "First-year PhD candidate at HKUST NLP Group"
@@ -67,6 +67,8 @@ author:
 publication_category:
   books:
     title: 'Books'
+  preprints:
+    title: 'Preprints'
   manuscripts:
     title: 'Journal Articles'
   conferences:
